@@ -1,0 +1,8 @@
+FORMULA: [CHARACTER] + [ACTION] + [PLACE] + [LIGHT] + [CAMERA] + [STYLE] + [SOUND] — same order every scene.
+LOCK CHARACTER: Milo = small orange tabby, big green eyes, blue knitted scarf. Paste this exact line + seed 42 + ref image in every prompt; never reword it.
+LOCK SOUND: one warm voice for Milo; rain (soft, -18dB), piano (slow, 72bpm), meow (same clip). Same mix every scene.
+LOCK LOOK: 9:16, 24fps, Pixar-style 3D, soft warm light, smooth slow motion, no camera jumps.
+WORKFLOW: 1) character sheet 2) seed+ref test 1 frame 3) write 3 scene prompts 4) render 5) check face/scarf/seed 6) fix only the broken lock, re-render.
+TOOLS: image gen + video gen + voice gen, same settings saved as one preset.
+MILO: S1 rain, lantern unlit, Milo walks, rain+piano. S2 lantern glows gold, rain turns to sparkles, same Milo/seed/voice. S3 friends under umbrella, share light, same mix.
+CARRY-OVER: end each scene with its last frame as the next scene's ref image.
